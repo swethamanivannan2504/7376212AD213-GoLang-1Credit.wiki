@@ -10,3 +10,5 @@
 and go extension installed
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/c5aca2c0-9e00-43dd-a53e-1c38bf463672)
 
+## DAY 2 ## 
+
