@@ -64,10 +64,57 @@ docker run -idt nginx - to create container
 
 IMAGE CREATION IN DOCKER:
 
+#Create build stage based on buster image
+FROM golang:1.16-buster AS builder
+
+# Create working directory under /app
+WORKDIR /app
+
+# Copy over all go config (go.mod, go.sum etc.)
+COPY go.* ./
+
+# Install any required modules
+RUN go mod download
+# Copy over Go source code
+COPY *.go ./
+
+# Run the Go build and output binary under hello_go_http
+RUN go build -o /hello_go_http
+
+# Make sure to expose the port the HTTP server is using
+EXPOSE 8080
+
+# Run the app binary when we run the container
+ENTRYPOINT ["/hello_go_http"]
+
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/c2ea0452-bc55-4494-8f71-be9ce5932c37)
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/f27f776e-c333-4818-9dc8-c4faed302638)
 
 MULTI STAGE:
+
+FROM golang:1.16-buster AS builder
+
+WORKDIR /app
+
+COPY go.* ./
+
+RUN go mod download
+
+COPY *.go ./
+
+RUN go build -o /hello_go_http
+# Create a new release build stage
+FROM gcr.io/distroless/base-debian10
+
+# Set the working directory to the root directory path
+WORKDIR /
+
+# Copy over the binary built from the previous stage
+COPY --from=builder /hello_go_http /hello_go_http
+
+EXPOSE 8080
+
+ENTRYPOINT ["/hello_go_http"]
 
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/ab1b59c2-2922-4133-ab50-b02f9caae390)
 
