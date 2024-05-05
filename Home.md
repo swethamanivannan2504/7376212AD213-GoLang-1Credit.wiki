@@ -1,9 +1,9 @@
-### DAY 1 ### 
+## DAY 1 ##
 1.successfully installed postman
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/df577e20-b2bb-4ee4-928b-7324727e2449)
 2. a required Docker application has been installed successfully
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/347bf645-7f15-42db-a482-339ddcbb7b42)
-3.  VSCode Installed
+3.VSCode Installed
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/adab44f8-9389-417b-b2b3-7b785b5e7255)
 4.Golang has been installed and its version has been checked using  go version command
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/a4d28abe-0ae1-4758-a7d1-471436e23086)
@@ -11,4 +11,44 @@ and go extension installed
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/c5aca2c0-9e00-43dd-a53e-1c38bf463672)
 
 ## DAY 2 ## 
+Step 1: created a directory named as http_server
+step 2: created a go.mod file using command go mod init hellogohttp/m/v2 
+step 3: created a main.go inside the http_server folder
+
+package main
+
+import (
+	"fmt"
+	"log"
+	"net/http"
+)
+
+func main() {
+	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Hello, World!")
+	})
+	http.HandleFunc("/name", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Swetha")
+	})
+	http.HandleFunc("/regnumber", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "7376212AD213")
+	})
+
+	http.HandleFunc("/department", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "AI&DS")
+	})
+	http.HandleFunc("/color", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprintf(w, "Black")
+	})
+	fmt.Printf("Server running (port=8080), route: http://localhost:8080/helloworld\n")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
+		log.Fatal(err)
+	}
+}
+
+## ouput: ##
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/5563354f-4679-4893-a6e9-67d3d5647bd8)
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/7ace522b-8b9b-4411-88a3-00b6b7184b38)
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/e0341fbc-c69c-4407-a6dc-7a185536b30a)
+
 
