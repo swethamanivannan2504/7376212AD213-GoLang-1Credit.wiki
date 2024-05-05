@@ -55,6 +55,11 @@ func main() {
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/bc33ad64-eb53-47eb-b9be-760f34e081c8)
 
  ### DOCKER ###
+COMMAND USED:
+docker version-to view the version
+docker images - to view images
+docker ps - to view container
+docker run -idt nginx - to create container
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/65a63256-71b4-4865-8045-215c60611487)
 
 
