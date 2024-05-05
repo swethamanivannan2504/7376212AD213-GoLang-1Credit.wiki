@@ -1,3 +1,4 @@
+### DAY 1 ### 
 1.successfully installed postman
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/df577e20-b2bb-4ee4-928b-7324727e2449)
 2. a required Docker application has been installed successfully
