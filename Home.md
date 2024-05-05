@@ -71,3 +71,10 @@ MULTI STAGE:
 
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/ab1b59c2-2922-4133-ab50-b02f9caae390)
 
+image size reduced
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/6cb78c15-49f2-4c45-90db-ad9dc94cf364)
+push multisatge image docker
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/aa6e9947-6d07-440e-92f0-69392f6a927c)
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/550efd10-cd35-474f-a42e-6a2fa19435b6)
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/790781af-ede6-472c-9913-697e65958326)
+
