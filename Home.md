@@ -61,9 +61,13 @@ docker images - to view images
 docker ps - to view container
 docker run -idt nginx - to create container
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/65a63256-71b4-4865-8045-215c60611487)
-image creation  in docker
-![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/c2ea0452-bc55-4494-8f71-be9ce5932c37)
 
+IMAGE CREATION IN DOCKER:
+
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/c2ea0452-bc55-4494-8f71-be9ce5932c37)
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/f27f776e-c333-4818-9dc8-c4faed302638)
 
+MULTI STAGE:
+
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/ab1b59c2-2922-4133-ab50-b02f9caae390)
 
