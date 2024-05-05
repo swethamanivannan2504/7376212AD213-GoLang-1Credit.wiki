@@ -64,5 +64,6 @@ docker run -idt nginx - to create container
 image creation  in docker
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/c2ea0452-bc55-4494-8f71-be9ce5932c37)
 
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/f27f776e-c333-4818-9dc8-c4faed302638)
 
 
