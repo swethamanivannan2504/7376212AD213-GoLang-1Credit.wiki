@@ -46,11 +46,15 @@ func main() {
 	}
 }
 
-## ouput: ##
+### ouput: ###
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/5563354f-4679-4893-a6e9-67d3d5647bd8)
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/7ace522b-8b9b-4411-88a3-00b6b7184b38)
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/e0341fbc-c69c-4407-a6dc-7a185536b30a)
 
-In postman:
+### In postman: ###
 ![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/bc33ad64-eb53-47eb-b9be-760f34e081c8)
+
+ ### DOCKER ###
+![image](https://github.com/swethamanivannan2504/7376212AD213-GoLang-1Credit/assets/168891814/65a63256-71b4-4865-8045-215c60611487)
+
 
